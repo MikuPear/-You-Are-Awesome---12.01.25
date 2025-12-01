@@ -1,1 +1,1 @@
-You Are Awesome! App from Ch. 1 of Prof. John Gallaugher's SwiftUI Course!
+You Are Awesome! App from Ch. 12 of Prof. John Gallaugher's SwiftUI Course!
